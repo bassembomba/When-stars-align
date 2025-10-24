@@ -18,6 +18,12 @@ Why you'll enjoy it
 - Hands-on graphics code: great for learning how textures, mesh loading, and simple game loops work.
 - Tiny, standalone, and fast — clone and run in minutes.
 
+## Screenshots:
+![WhatsApp Image 2025-10-24 at 5 16 38 PM](https://github.com/user-attachments/assets/0c1e6ed9-8ef0-4fd9-b592-443c7946bc82)
+
+![WhatsApp Image 2025-10-24 at 5 16 38 PM (1)](https://github.com/user-attachments/assets/8bf479ef-f94b-40f6-9c23-6fa452e11c20)
+
+
 Playtime — how to build & run (Linux)
 1. Install dependencies:
    - Debian/Ubuntu: sudo apt-get install build-essential libgl1-mesa-dev libglu1-mesa-dev freeglut3-dev libglew-dev
